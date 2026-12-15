@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Yang-Mills-RG-Neuralese in your research, please cite this work."
+title: "Yang-Mills-RG-Neuralese: Non-Abelian SO(3) Lattice Gauge Theory, Wilson Plaquette Flows, and Kadanoff-Wilson Renormalization Group Universality for Deep Continuous Neuralese"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+url: "https://github.com/song-nguyet/yang-mills-rg-neuralese"
+repository-code: "https://github.com/song-nguyet/yang-mills-rg-neuralese"
+authors:
+  - alias: "song-nguyet"
+    name: "Song Nguyet Research Collective"
+keywords:
+  - lattice-gauge-theory
+  - yang-mills
+  - wilson-loops
+  - renormalization-group
+  - neuralese
+  - deep-learning-theory

@@ -1,0 +1,24 @@
+{
+  "engine": "YANG-MILLS-RG-NEURALESE v1.0.0 Zero-Dependency Rust Non-Abelian Lattice Gauge & Renormalization Group Core",
+  "runtime_ms": 4.38,
+  "so3_lattice_yang_mills": {
+    "lattice_nx": 6,
+    "lattice_ny": 6,
+    "num_plaquettes": 36,
+    "local_gauge_invariance_action_diff": 0.0000000000000000,
+    "initial_wilson_action": 23.029854,
+    "final_wilson_action": 0.000208,
+    "action_reduction_pct": 100.00,
+    "initial_mean_wilson_loop": 0.360282,
+    "final_mean_wilson_loop": 0.999994,
+    "strictly_monotone_ym_flow": true,
+    "max_so3_manifold_drift": 0.000000000000005
+  },
+  "kadanoff_wilson_renormalization_group": {
+    "initial_fine_lattice_sites": 256,
+    "rg_decimation_octaves": 5,
+    "semantic_order_retention_pct": 102.06,
+    "irrelevant_uv_stego_suppression_pct": 99.9921,
+    "effective_uv_rg_exponent": 2.7251
+  }
+}
