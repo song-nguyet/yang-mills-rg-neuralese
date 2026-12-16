@@ -19,6 +19,7 @@
 
 > **Part VIII of the Post-Language Scientific AI Octalogy (`@song-nguyet`):**
 > Formulates multi-agent & multi-layer continuous coordinate transformations as **Non-Abelian $SO(3)$ Lattice Yang–Mills Gauge Fields (Wilson Plaquette Holonomy)** and proves deep Transformer steganographic depth-decoherence from **Kadanoff–Wilson Multi-Scale Renormalization Group (RG) Universality** in zero-external-dependency Rust + LLVM `wasm32` SIMD128.
+> **📋 Evidence status (Baseline 2026):** claim IDs, seeds, artifacts and limits live in the [claims ledger](https://github.com/song-nguyet/song-nguyet.github.io/blob/main/CLAIMS.md); rerun instructions in [REPRO.md](https://github.com/song-nguyet/song-nguyet.github.io/blob/main/REPRO.md). **External independent reproductions: 0** (2026-12-16). This repository is a **formal-model studio** (layer VIII) on synthetic systems — not empirical physics or neuralese evidence.
 
 ## Core Physics & Algorithms
 

@@ -1,0 +1,35 @@
+{
+  "title": "Yang-Mills-RG-Neuralese: Non-Abelian SO(3) Lattice Gauge Theory, Wilson Plaquette Flows, and Kadanoff-Wilson Renormalization Group Universality for Deep Continuous Neuralese",
+  "description": "<p>Non-Abelian SO(3) lattice gauge theory, Wilson plaquette flows and Kadanoff-Wilson renormalization-group universality applied to deep continuous neuralese, in dependency-free Rust and WebAssembly. Formal-model studio for layer VIII on synthetic systems; it is not empirical physics or neuralese evidence.</p>",
+  "upload_type": "software",
+  "publication_date": "2026-12-15",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Song Nguyệt",
+      "affiliation": "Independent Post-Language AI Research"
+    }
+  ],
+  "keywords": [
+    "lattice-gauge-theory",
+    "yang-mills",
+    "wilson-loops",
+    "renormalization-group",
+    "neuralese",
+    "deep-learning-theory"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "https://github.com/song-nguyet/song-nguyet.github.io/blob/main/CLAIMS.md",
+      "scheme": "url"
+    },
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "https://github.com/song-nguyet/song-nguyet.github.io/blob/main/ROADMAP.md",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Part of the Neuralese Baseline 2026 (v5.0.0). Claim status: Formal-model studio, layer VIII. Synthetic systems; not empirical physics or neuralese evidence. External independent reproductions: 0 as of 2026-12-16."
+}
