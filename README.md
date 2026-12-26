@@ -16,10 +16,10 @@
 <p align="center">
   <a href="https://song-nguyet.github.io/yang-mills-rg-neuralese/"><b>🚀 Launch Live WASM SIMD128 Lattice Yang–Mills &amp; RG Studio</b></a> •
   <a href="https://github.com/song-nguyet/yang-mills-rg-neuralese/releases/download/v1.0.0/Yang_Mills_RG_Neuralese_Paper_v1.0.pdf"><b>📄 Download Compiled Paper PDF</b></a> •
-  <a href="https://song-nguyet.github.io/"><b>🌐 @song-nguyet 3D Octalogy Observatory &amp; NeuraleseBench-v1</b></a>
+  <a href="https://song-nguyet.github.io/"><b>🌐 @song-nguyet Unified 3D Observatory &amp; NeuraleseBench-v1</b></a>
 </p>
 
-> **Part VIII of the Post-Language Scientific AI Octalogy (`@song-nguyet`):**
+> **Part VIII of the Post-Language Scientific AI ecosystem (originally released as the Octalogy; current ecosystem: 13 repositories — see the hub):**
 > Formulates multi-agent & multi-layer continuous coordinate transformations as **Non-Abelian $SO(3)$ Lattice Yang–Mills Gauge Fields (Wilson Plaquette Holonomy)** and proves deep Transformer steganographic depth-decoherence from **Kadanoff–Wilson Multi-Scale Renormalization Group (RG) Universality** in zero-external-dependency Rust + LLVM `wasm32` SIMD128.
 > **📋 Evidence status (Baseline 2026):** claim IDs, seeds, artifacts and limits live in the [claims ledger](https://github.com/song-nguyet/song-nguyet.github.io/blob/main/CLAIMS.md); rerun instructions in [REPRO.md](https://github.com/song-nguyet/song-nguyet.github.io/blob/main/REPRO.md). **External independent reproductions: 0** (2026-12-16). This repository is a **formal-model studio** (layer VIII) on synthetic systems — not empirical physics or neuralese evidence.
 
