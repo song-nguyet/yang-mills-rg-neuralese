@@ -1,5 +1,8 @@
 # YANG-MILLS-RG-NEURALESE — Non-Abelian $SO(3)$ Lattice Gauge Theory & Kadanoff–Wilson Renormalization Group
 
+> 📖 **[Yang-Mills-RG-Neuralese Explained — full scientific explainer (EN/VI) / Giải thích khoa học đầy đủ song ngữ Anh–Việt](https://song-nguyet.github.io/yang-mills-rg-neuralese-explained.html)** ([mirror in this repo's Pages](https://song-nguyet.github.io/yang-mills-rg-neuralese/explained.html))
+
+
 > **Zenodo DOI:** [`10.5281/zenodo.25467779`](https://doi.org/10.5281/zenodo.25467779) (record version `1.0.0`; archived from the archive-only patch release `v1.0.1`).
 
 <p align="center">
