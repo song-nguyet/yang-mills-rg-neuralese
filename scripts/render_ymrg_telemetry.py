@@ -26,7 +26,7 @@ d.text(
 )
 d.text(
     (28, 50),
-    f"Zero-Dependency Rust Core ({DATA['runtime_ms']} ms) • Exact Local SO(3) Gauge Invariance • Wilson Plaquette Flow • Kadanoff-Wilson RG",
+    f"Zero-Dependency Rust Core ({DATA['runtime_ms']} ms) • Synthetic Lattice Fixtures • Wilson Plaquette Flow • Kadanoff-Wilson RG",
     fill=(143, 165, 212),
     font=f_mono,
 )
@@ -36,7 +36,7 @@ rg = DATA["kadanoff_wilson_renormalization_group"]
 
 # Panel 1: SO(3) Lattice Yang-Mills Action Dissipation
 d.rounded_rectangle([28, 86, 668, 552], radius=14, fill=(11, 18, 35), outline=(37, 54, 94), width=2)
-d.text((48, 102), "1. SO(3) Lattice Yang-Mills Rodrigues Flow & Local Gauge Invariance", fill=(56, 189, 248), font=f_sub)
+d.text((48, 102), "1. SO(3) Wilson Action (Illustrative Curve)", fill=(56, 189, 248), font=f_sub)
 gx0, gy0, gx1, gy1 = 84, 150, 642, 456
 d.rectangle([gx0, gy0, gx1, gy1], outline=(35, 52, 90), width=1)
 s0 = ym["initial_wilson_action"]
@@ -55,7 +55,7 @@ d.text((48, 524), f"• Max SO(3) Manifold Orthogonality Drift ||U^T U - I||_F: 
 
 # Panel 2: Kadanoff-Wilson RG Flow (Relevant IR Semantics vs Irrelevant UV Stego)
 d.rounded_rectangle([692, 86, 1332, 552], radius=14, fill=(11, 18, 35), outline=(37, 54, 94), width=2)
-d.text((712, 102), "2. Kadanoff-Wilson Multi-Scale RG Flow (256 -> 8 Lattice Sites)", fill=(167, 139, 250), font=f_sub)
+d.text((712, 102), "2. Synthetic Coarse-Graining (Illustrative Curves)", fill=(167, 139, 250), font=f_sub)
 
 rgx0, rgy0, rgx1, rgy1 = 748, 150, 1304, 456
 d.rectangle([rgx0, rgy0, rgx1, rgy1], outline=(35, 52, 90), width=1)
@@ -69,9 +69,9 @@ for k in range(6):
     pts_uv.append((xx, rgy1 - int((uv_pct / 108.0) * (rgy1 - rgy0))))
 d.line(pts_ir, fill=(56, 189, 248), width=3)
 d.line(pts_uv, fill=(248, 113, 113), width=3)
-d.text((712, 474), f"• Cyan (Relevant Macroscopic Semantic Field): {rg['semantic_order_retention_pct']:.2f}% Retained at IR Fixed Point", fill=(56, 189, 248), font=f_mono)
-d.text((712, 500), f"• Red (Irrelevant Microscopic UV Stego/Syntax): -{rg['irrelevant_uv_stego_suppression_pct']:.3f}% Suppressed!", fill=(248, 113, 113), font=f_mono)
-d.text((712, 524), f"• Effective UV RG Decay Exponent: Δ_uv = {rg['effective_uv_rg_exponent']:.3f} (Explains 30-Layer Depth Decoherence)", fill=(205, 224, 255), font=f_mono)
+d.text((712, 474), f"• Cyan (Low-frequency energy): {rg['semantic_order_retention_pct']:.2f}% of initial energy", fill=(56, 189, 248), font=f_mono)
+d.text((712, 500), f"• Red (High-frequency remainder): -{rg['irrelevant_uv_stego_suppression_pct']:.3f}% Suppressed!", fill=(248, 113, 113), font=f_mono)
+d.text((712, 524), f"• Endpoint energy decay estimate = {rg['effective_uv_rg_exponent']:.3f} (synthetic ring)", fill=(205, 224, 255), font=f_mono)
 
 out = os.path.join(BASE, "assets", "yang_mills_rg_telemetry.png")
 os.makedirs(os.path.dirname(out), exist_ok=True)

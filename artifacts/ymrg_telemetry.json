@@ -1,6 +1,7 @@
 {
   "engine": "YANG-MILLS-RG-NEURALESE v1.0.0 Zero-Dependency Rust Non-Abelian Lattice Gauge & Renormalization Group Core",
-  "runtime_ms": 4.38,
+  "runtime_ms": 9.06,
+  "claim_scope": "synthetic_gauge_lattice_and_scalar_ring_no_transformer_measurements",
   "so3_lattice_yang_mills": {
     "lattice_nx": 6,
     "lattice_ny": 6,

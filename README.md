@@ -23,18 +23,18 @@
 </p>
 
 > **Part VIII of the Post-Language Scientific AI ecosystem (originally released as the Octalogy; current ecosystem: 13 repositories — see the hub):**
-> Formulates multi-agent & multi-layer continuous coordinate transformations as **Non-Abelian $SO(3)$ Lattice Yang–Mills Gauge Fields (Wilson Plaquette Holonomy)** and proves deep Transformer steganographic depth-decoherence from **Kadanoff–Wilson Multi-Scale Renormalization Group (RG) Universality** in zero-external-dependency Rust + LLVM `wasm32` SIMD128.
+> Demonstrates Wilson plaquette gauge invariance and Kadanoff–Wilson inspired coarse-graining on two synthetic lattices.
 > **📋 Evidence status (Baseline 2026):** claim IDs, seeds, artifacts and limits live in the [claims ledger](https://github.com/song-nguyet/song-nguyet.github.io/blob/main/CLAIMS.md); rerun instructions in [REPRO.md](https://github.com/song-nguyet/song-nguyet.github.io/blob/main/REPRO.md). **External independent reproductions: 0** (2026-12-16). This repository is a **formal-model studio** (layer VIII) on synthetic systems — not empirical physics or neuralese evidence.
 
 ## Core Physics & Algorithms
 
 1. **Non-Abelian $SO(3)$ Lattice Gauge Invariance & Rodrigues Yang–Mills Flow (`crates/ymrg-core/src/lattice_yang_mills.rs`):**
-   - Certifies machine-precision local gauge invariance $|S_{\text{YM}}[U^G] - S_{\text{YM}}[U]| < 10^{-14}$ under arbitrary private coordinate rotations $G(x) \in SO(3)$ at every `(agent, layer)` site, while annealing non-Abelian semantic curvature vortices by **`> 99%`** along the intrinsic Lie-algebra $\mathfrak{so}(3)$ Rodrigues exponential flow (`||U^T U - I||_F < 1e-13`).
+   - On the synthetic `6 × 6` gauge fixture, the tested local rotations preserve Wilson action to floating-point tolerance and the 160-step flow reduces action by over 99%.
 2. **Kadanoff–Wilson Multi-Scale Renormalization Group Decimation (`crates/ymrg-core/src/renormalization_group.rs`):**
-   - Coarse-grains `256 -> 8` fine token sites across `5` dyadic RG octaves ($b = 2$), suppressing RG-irrelevant UV covert perturbations by **`> 99.8%`** ($\Delta_{\text{uv}} > 2$) while retaining **`> 95%`** macroscopic IR semantic order at the Wilson–Fisher fixed point.
+   - A prescribed smoothing, decimation and rescaling rule reduces a synthetic 1D ring from `256 → 8` sites over five octaves. UV remainder energy falls by `99.9921%`; IR energy finishes at `102.06%` of its initial value. The legacy `effective_uv_rg_exponent` is an endpoint decay estimate, not a scaling dimension or a measurement on Transformer layers.
 
 ## Giải Thích Bằng Tiếng Việt
-**YANG-MILLS-RG-NEURALESE (`v1.0.0`)** là mảnh ghép số 8 hoàn tất **Bát Tuyệt Khoa Học AI Hậu-Ngôn-Ngữ `@song-nguyet`**, đưa **Lý thuyết Trường Chuẩn Phi Giao Hoán $SO(3)$ trên Mạng Tinh Thể (Wilson Loops & Dòng Gradient Yang–Mills)** và **Nhóm Tái Chuẩn Hóa Đa Thang Đo Kadanoff–Wilson (RG Flow)** vào giải tích sâu chuỗi lớp Transformer: bất biến tuyệt đối (`< 1e-14`) trước mọi phép xoay hệ quy chiếu riêng của từng agent, san phẳng xoáy độ cong ngữ nghĩa `> 99%`, và chứng minh bằng vật lý thống kê vì sao nhiễu giấu tin vi mô tự suy giảm `> 99.8%` qua chiều sâu mạng trong khi ý nghĩa vĩ mô được bảo toàn tại điểm bất động hồng ngoại.
+**YANG-MILLS-RG-NEURALESE** minh họa trường chuẩn SO(3) và phép thô hóa trên mạng tổng hợp. Kết quả chỉ áp dụng cho cấu hình mô phỏng; không đo lớp Transformer hay xác lập điểm bất động Wilson–Fisher.
 
 ## License
 MIT License — see [LICENSE](LICENSE).
