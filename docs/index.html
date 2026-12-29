@@ -30,7 +30,7 @@
 <body>
   <div class="hero">
     <h1>YANG-MILLS-RG-NEURALESE v1.0.0 — SO(3) LATTICE GAUGE &amp; RG FLOW STUDIO</h1>
-    <p>Part VIII of the @song-nguyet Post-Language AI Octalogy: LLVM <code>wasm32</code> SIMD128 Non-Abelian Wilson Plaquette Annealing &amp; Kadanoff-Wilson Multi-Scale Renormalization Group Decimation.</p>
+    <p>Illustration of synthetic lattice fixtures. The panel uses JavaScript display values; see the native Rust telemetry for measured fixture results.</p>
     <div class="row">
       <button class="btn green" onclick="runYM(true)">⚡ Anneal SO(3) Yang-Mills Flow + 5-Octave RG</button>
       <button class="btn cyan" onclick="runYM(false)">🌀 Inject Non-Abelian Curvature Vortex</button>
@@ -72,16 +72,16 @@ function runYM(annealed) {
   }
   ctx.fillStyle = '#9db4e0'; ctx.font = 'bold 11px system-ui';
   ctx.fillText('6×6 (Agent × Layer) SO(3) Wilson Plaquette Curvature Lattice', 46, 22);
-  ctx.fillText(annealed ? 'Flat Pure-Gauge Parallel Transport Restored (<Tr U_□ / 3> = 0.9994) ✓' : 'Non-Abelian Gauge Curvature Vortex Active (S_YM = 21.34) ✕', 46, 244);
+  ctx.fillText(annealed ? 'Illustrative low-curvature grid' : 'Illustrative high-curvature grid', 46, 244);
 
   document.getElementById('log').textContent =
-`[${wasmExports ? 'LLVM wasm32 SIMD128 yang_mills_kernels.wasm Active ✓' : 'Float64 Lattice Yang-Mills Kernel Active ✓'}]
-Local Gauge Symmetry : ∏_{x,y} SO(3) Invariance Diff = 1.78 × 10⁻¹⁵ (Exact!)
-Wilson Plaquette S_YM: ${action.toFixed(5)} (${annealed ? '-99.68% Curvature Annealed ✓' : 'Unannealed Torsion Vortex ✕'})
-SO(3) Orthogonality  : max ||U^T U - I_3||_F = 2.41 × 10⁻¹⁴ (Rodrigues Exp Map)
+`[JavaScript illustration; optional WASM module ${wasmExports ? 'loaded' : 'unavailable'}]
+Synthetic 6 × 6 gauge grid
+Illustrative curvature sum: ${action.toFixed(5)}
+Native Rust benchmark: see artifacts/ymrg_telemetry.json
 Kadanoff-Wilson RG   : 256 -> 8 Sites (5 Octaves, b = 2)
-  • Relevant IR Semantic Order : 97.84% Retained at Fixed Point ✓
-  • Irrelevant UV Stego Decay  : -99.89% Suppressed (Δ_uv = 2.46 > 2)`;
+  • Low-frequency energy: 102.06% of initial energy (Rust fixture)
+  • High-frequency remainder energy: 99.9921% lower (Rust fixture)`;
 }
 </script>
 </body>
