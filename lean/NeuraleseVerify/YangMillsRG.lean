@@ -153,6 +153,19 @@ theorem rot3_inverse (c s : Rat) (h : c^2 + s^2 = 1) :
     mul (rot3 c s) (rot3 c (-s)) = id3 := by
   apply m3_ext <;> simp [mul, rot3, id3] <;> grind
 
+theorem rot3_transpose (c s : Rat) : trans (rot3 c s) = rot3 c (-s) := by
+  apply m3_ext <;> simp [trans, rot3] <;> grind
+
+theorem rot3_orthogonal_right (c s : Rat) (h : c^2 + s^2 = 1) :
+    mul (rot3 c s) (trans (rot3 c s)) = id3 := by
+  apply m3_ext <;> simp [mul, trans, rot3, id3] <;> grind
+
+theorem rot3_preserves_inner (c s x1 y1 z1 x2 y2 z2 : Rat)
+    (h : c^2 + s^2 = 1) :
+    (c*x1 - s*y1)*(c*x2 - s*y2) + (s*x1 + c*y1)*(s*x2 + c*y2) + z1*z2 =
+      x1*x2 + y1*y2 + z1*z2 := by
+  grind
+
 
 /-- Kadanoff–Wilson decimation: pair-sum from 4 fine sites to 2 coarse sites. -/
 structure Fine4 where
