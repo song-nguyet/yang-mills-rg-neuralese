@@ -188,4 +188,31 @@ theorem rg_decimation_conserves_charge (f : Fine4) :
     coarseSum (decimate f) = fineSum f := by
   cases f; simp [coarseSum, decimate, fineSum]; grind
 
+def madd (A B : M3) : M3 :=
+  ⟨A.m00+B.m00, A.m01+B.m01, A.m02+B.m02,
+   A.m10+B.m10, A.m11+B.m11, A.m12+B.m12,
+   A.m20+B.m20, A.m21+B.m21, A.m22+B.m22⟩
+
+def mscale (c : Rat) (A : M3) : M3 :=
+  ⟨c*A.m00, c*A.m01, c*A.m02,
+   c*A.m10, c*A.m11, c*A.m12,
+   c*A.m20, c*A.m21, c*A.m22⟩
+
+def zero3 : M3 := ⟨0, 0, 0, 0, 0, 0, 0, 0, 0⟩
+
+theorem madd_comm (A B : M3) : madd A B = madd B A := by
+  apply m3_ext <;> simp [madd] <;> grind
+
+theorem madd_assoc (A B C : M3) : madd (madd A B) C = madd A (madd B C) := by
+  apply m3_ext <;> simp [madd] <;> grind
+
+theorem madd_zero (A : M3) : madd zero3 A = A := by
+  apply m3_ext <;> simp [madd, zero3] <;> grind
+
+theorem trace_madd (A B : M3) : trace (madd A B) = trace A + trace B := by
+  simp [trace, madd]; grind
+
+theorem trace_mscale (c : Rat) (A : M3) : trace (mscale c A) = c * trace A := by
+  simp [trace, mscale]; grind
+
 end Neuralese.YangMills
