@@ -145,6 +145,15 @@ theorem plaquette_gauge_invariant
   rw [htelescope, trace_mul_cyclic3 G0 (plaquette U1 U2 U3 U4) H0]
   rw [mul_assoc (plaquette U1 U2 U3 U4) H0 G0, h0, mul_id_right]
 
+theorem rot3_preserves_norm (c s x y z : Rat) (h : c^2 + s^2 = 1) :
+    (c*x - s*y)^2 + (s*x + c*y)^2 + z^2 = x^2 + y^2 + z^2 := by
+  grind
+
+theorem rot3_inverse (c s : Rat) (h : c^2 + s^2 = 1) :
+    mul (rot3 c s) (rot3 c (-s)) = id3 := by
+  apply m3_ext <;> simp [mul, rot3, id3] <;> grind
+
+
 /-- Kadanoff–Wilson decimation: pair-sum from 4 fine sites to 2 coarse sites. -/
 structure Fine4 where
   f0 : Rat
